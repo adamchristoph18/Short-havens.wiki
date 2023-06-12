@@ -1,4 +1,4 @@
-Welcome to the API-project wiki!
+## Short Havens Redux Store Shape
 
 ```js
 
